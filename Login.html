@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Document</title>
+  <title>BandotLogin</title>
   
   <style>
   
@@ -38,14 +38,19 @@
   }
   
   button {
-    width: 100px;
+    width: 250px;
     height: 40px;
     padding: 10px 14px;
     background-color: #ffffff34;
     border-radius: 14px;
     border: 2px solid black;
     box-shadow: 3px 3px black;
+    font-size: 15px;
     
+  }
+  
+  b {
+    width: 200px;
   }
   
   button:hover {
@@ -58,6 +63,7 @@
     border-radius: 10px;
     width: 250px;
     height: 35px;
+    background-color: transparent;
   }
   
   form {
@@ -67,7 +73,11 @@
     backdrop-filter: blur(7px)
     border: 1px solid #ffffff83;
     box-shadow: 0 8px 32px #0000008a;
+    border-radius: 14px;
+    background-color: transparent;
+    outline: none;
   }
+
   </style>
 </head>
 <body>
@@ -75,18 +85,19 @@
     <form>
       <h1><b>Login</b></h1>
       <font>Nama:</font><br>
-      <input type="name" id="name" name="name" placeholder="Masukan Nama.."><br>
+      <input type="name" id="name" name="name" placeholder="Username"><br>
       
       <font>Email:</font><br>
-      <input type="email" id="email" name="email" placeholder="Masukan Email.."><br>
+      <input type="email" id="email" name="email" placeholder="Email"><br>
       
-      <font>Password</font><br>
-      <input type="password" id="password" name="password" placeholder="Masukan Password.."><br>
+      <font>Password:</font><br>
+      <input type="password" id="password" name="password" placeholder="Password"><br>
+      
+      <a href="">Lupa password?</a><br><br>
+      <button><b>Login</b></button><br>
       <p>Belum Punya Akun? <a href="index11.html">Daftar</a></p>
-      
-      <button>Login</button>
       
     </form>
   </center>
-</body>
+ </body>
 </html>
